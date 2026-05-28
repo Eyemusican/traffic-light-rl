@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <input>
+        <net-file value="thimphu.net.xml"/>
+        <route-files value="thimphu_new.rou.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="1000"/>
+    </time>
+    <processing>
+        <time-to-teleport value="-1"/>
+    </processing>
+    <gui_only>
+        <gui-settings-file value="viewSettings.xml"/>
+        <delay value="50"/>
+    </gui_only>
+</configuration>

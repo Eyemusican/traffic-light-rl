@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+    <!-- Incoming: cars enter the intersection from these edges -->
+    <edge id="south_to_center" from="south"  to="center" numLanes="2" speed="13.89" type="urban"/>
+    <edge id="west_to_center"  from="west"   to="center" numLanes="2" speed="13.89" type="urban"/>
+
+    <!-- Outgoing: cars exit the intersection through these edges -->
+    <edge id="center_to_north" from="center" to="north"  numLanes="2" speed="13.89" type="urban"/>
+    <edge id="center_to_east"  from="center" to="east"   numLanes="2" speed="13.89" type="urban"/>
+    <edge id="center_to_west"  from="center" to="west"   numLanes="2" speed="13.89" type="urban"/>
+    <edge id="center_to_south" from="center" to="south"  numLanes="2" speed="13.89" type="urban"/>
+</edges>

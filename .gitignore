@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+*.pth
+thimphu.osm
+Thimphu.osm
+training_log.csv
+*.pdf
+*.png
+*results*.txt
+trips.trips.xml
